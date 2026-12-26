@@ -1,2 +1,5 @@
-# project-1012835
-plant watering tracker- a web application for managing plants and tracking schedules
+# Plant Watering Tracker
+Student: Sude Turkcan
+Student Code: 1012835
+Course: Introduction to Programming
+
