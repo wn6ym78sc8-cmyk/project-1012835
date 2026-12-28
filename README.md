@@ -19,9 +19,11 @@ Plant Watering Tracker is a web application for people who want to take better c
 
 ## 3. Mini games and reward system
 users will be able to play some mini games and collect points from them. Points can be used to unlock some items, such as:
-Different plant pot designs.
-Watering can skins.
-Decorative sticks for plant soil.
+
+-Different plant pot designs.
+-Watering can skins.
+-Decorative sticks for plant soil.
+
 (The reward system will be optional. Users will be able to use the main features without playing games.)
 
 ## 4. Technologies Used
@@ -34,7 +36,10 @@ My goal is to create a useful and easy-to-use application which helps people fol
 
 ## 6. Database design
 The SQLite database is used to store user information, hashed passwords, registered plants and watering history. It helps users manage their plants and track watering dates.
-three main database tables in SQLite:
+
+There is three main database tables:
+
+
 
 **1. Users Table**
 -id: Unique ID for each user.
@@ -59,32 +64,32 @@ three main database tables in SQLite:
 -notes: Optional notes about watering.
 
 ## 7. Application Routes
-**7.1.** `/` : This is the main page of the application. Users can go to the login or registration page from here.
-**7.2.** `/register` : Users can create a new account by entering their information. Passwords will be stored securely as hashes.
-**7.3.** `/login` : Registered users can log in with their email and password. A session will be created after a successful login.
-**7.4.** `/logout` : Users can log out of their accounts. Their current session will be ended.
-**7.5.** `/dashboard` : Users can see their registered plants on this page. They can check the next watering dates.
-**7.6.** `/plants/add` : Users can add new plants by entering their names, categories and watering intervals.
-**7.7.** `/plants/<int:plant_id>/edit` : Users can change the information of their plants whenever they need to.
-**7.8.** `/plants/<int:plant_id>/delete` : Users can remove plants from their personal list.
-**7.9.** `/plants/<int:plant_id>/water` : Users can record when they water a plant. The application will calculate the next watering date.
+-**7.1.** `/` : This is the main page of the application. Users can go to the login or registration page from here.
+-**7.2.** `/register` : Users can create a new account by entering their information. Passwords will be stored securely as hashes.
+-**7.3.** `/login` : Registered users can log in with their email and password. A session will be created after a successful login.
+-**7.4.** `/logout` : Users can log out of their accounts. Their current session will be ended.
+-**7.5.** `/dashboard` : Users can see their registered plants on this page. They can check the next watering dates.
+-**7.6.** `/plants/add` : Users can add new plants by entering their names, categories and watering intervals.
+-**7.7.** `/plants/<int:plant_id>/edit` : Users can change the information of their plants whenever they need to.
+-**7.8.** `/plants/<int:plant_id>/delete` : Users can remove plants from their personal list.
+-**7.9.** `/plants/<int:plant_id>/water` : Users can record when they water a plant. The application will calculate the next watering date.
 
 ## 8. main pages
-**Home Page**
+-**Home Page**
 This is the first page users will see when they open the application. They can go to the login or registration page from here.
-**Register Page**
+-**Register Page**
 Users can create a new account by entering their username, email and password.
-**Login Page**
+-**Login Page**
 Users can log in to their accounts using their email and password.
-**Dashboard**
+-**Dashboard**
 Users can see their plants and check which plants need watering. The next watering dates will also be shown here.
-**Add Plant Page**
+-**Add Plant Page**
 Users can add a new plant by entering its name, category and watering interval.
-**Edit Plant Page**
+-**Edit Plant Page**
 Users can update their plant information, such as the plant name or watering interval.
-**Mini Games Page**
+-**Mini Games Page**
 Users can play small games related to plants and collect points. These points can be used to unlock decorative items.
-**Settings Page**
+-**Settings Page**
 Users can change application settings, including the dark mode option.
 
 ## 9. special feature and algorithm
@@ -99,6 +104,7 @@ I plan to use a Linear Search algorithm to help users find their plants by name.
 If the plant is found, it will be shown in the search results. If there is no match, a message will be displayed.
 
 ## 10. project structure
+```text
 project-1012835/
 ├── app.py
 ├── helpers.py
@@ -119,6 +125,7 @@ project-1012835/
 │   └── script.js
 └── instance/
     └── plants.db
+```
 
 ### 10.1 File Descriptions
 - **app.py:** Contains the main Flask application and application routes.
