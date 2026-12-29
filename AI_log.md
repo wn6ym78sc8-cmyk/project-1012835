@@ -102,11 +102,20 @@ These questions helped me understand the application step by step instead of onl
 
 ### AI Usage Records
 
-| Date | AI question | What I used |
+| Date | AI question / prompt | What I used from the AI response and my own changes |
 |---|---|---|
-| 28 December 2026 | Why does my application redirect to the wrong page after login? | I used the explanation to understand the redirect problem and checked the route in my Flask application. |
-| 29 December 2026 | How can I display database information in an HTML template? | I used the explanation to understand how Flask passes database records to the dashboard template. |
-| 29 December 2026 | How can I test whether logout works correctly? | I tested the logout route and checked whether the dashboard redirected logged-out users to the login page. |
+| 22 December 2026 | How should I prepare my README.md file? | I used the guidance to describe the project and separate current features from planned features. I reviewed and edited the README content. |
+| 25 December 2026 | How should I organize my project files for submission? | I used the explanation about separating Python files, templates, static files and database files. I reviewed my project folder structure. |
+| 28 December 2026 | How do Flask routes work? | I used the explanation to understand how Flask routes connect URLs to Python functions. I reviewed the routes in my `app.py` file. |
+| 28 December 2026 | Why does my application redirect to the wrong page after login? | I used the explanation about `redirect()` and `url_for()`. I checked the login route, corrected the redirect destination and tested the login process again. |
+| 28 December 2026 | How can I securely store user passwords? | I learned why passwords should be stored as hashes instead of plain text. I reviewed the registration and login code. |
+| 28 December 2026 | How do Flask sessions work? | I learned how sessions store information about logged-in users. I checked how the application stores the user ID and username. |
+| 29 December 2026 | How do primary keys and foreign keys work in SQLite? | I used the explanation to understand relationships between database tables. I reviewed the Users, Plants and Waterings tables in `schema.sql`. |
+| 29 December 2026 | How can I display database information in an HTML template? | I learned how Flask passes database records to templates using `render_template()`. I checked the dashboard route and tested the plant information display. |
+| 29 December 2026 | How can I make sure users only see their own plants? | I used the explanation about filtering records with the logged-in user's ID. I reviewed the SQL query in the dashboard route. |
+| 29 December 2026 | How can I add new plant information to an SQLite database? | I learned how INSERT queries save information. I tested adding a plant through the application form. |
+| 29 December 2026 | How can I test whether logout works correctly? | I used the explanation about clearing session information. I tested logout and checked access to the dashboard afterwards. |
+| 29 December 2026 | How can I display multiple plants using HTML templates? | I learned how Jinja loops display database records. I reviewed the loop in `dashboard.html` and tested the plant list. |
 
 
 
