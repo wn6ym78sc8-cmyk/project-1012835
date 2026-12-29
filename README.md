@@ -9,17 +9,26 @@ Course: Introduction to Programming
 Department: Computer engineering
 
 ## 1. Project Overview
-Plant Watering Tracker is a web application for people who want to take better care of their plants. It's for people who have plants and want to remember when to water them. The main purpose of my project is to calculate the next watering date for each plant. Users will be able to create an account, add plants, set watering intervals and update plant information. And my application will also include some additional parts to make plant care more enjoyable.
+Plant Watering Tracker is a web application for people who want to take better care of their plants. It's for people who have plants and want to remember when to water them. The main purpose of my project is to calculate the next watering date for each plant. Users will be able to create an account, add plants, set watering intervals and update plant information. And my application will also include some additional parts to make plant care more enjoyable. (planned features)
 
-## 2. Main Features
+## 2. Current Features
 
-- User registration, login and logout.
-- Adding and managing personal plants.
-- Automatic calculation of the next watering date.
-- Watering history and schedule tracking.
+- User registration and login.
+- Secure password hashing.
+- User session management and logout.
+- Adding personal plants.
+- Viewing plants in the dashboard.
+- Storing user and plant information in an SQLite database.
+
+## 3. Planned Features
+
+- Automatic next watering date for each plant.
+- Watering history 
 - Six different plant categories.
-- Weather information.
+- Weather information to support plant care.
 - Dark mode option.
+- Optional mini-games and a points system.
+- Cosmetic rewards such as pot skins and watering can skins.
 
 ## 3. Mini games and reward system
 users will be able to play some mini games and collect points from them. Points can be used to unlock some items, such as:
